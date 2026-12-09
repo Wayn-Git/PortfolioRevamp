@@ -30,3 +30,4 @@ Feel free to reach out if you'd like to collaborate or have any questions!
 ---
 
 ⭐ Star this repo if you found it helpful!
+- 2026-12-10: clarified setup and usage notes
